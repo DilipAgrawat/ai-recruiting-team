@@ -1,0 +1,13 @@
+# Development only: test fixtures, transcripts and old drafts
+skill-workspaces/
+start-here/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.zip
+
+# Secrets: never commit
+.env
+.env.*

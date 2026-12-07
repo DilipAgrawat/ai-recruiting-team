@@ -1,0 +1,17 @@
+{
+  "name": "faastgrow",
+  "description": "Free Claude plugins from FaastGrow.",
+  "owner": {
+    "name": "FaastGrow",
+    "url": "https://faastgrow.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-recruiting-team",
+      "source": "./ai-recruiting-team",
+      "description": "An AI recruiting team for recruiting and staffing agencies: sourcing, screening, submissions, interviews, offers, placement care, timesheets, invoices and reporting.",
+      "category": "productivity",
+      "tags": ["recruiting", "staffing", "recruitment-agency", "sourcing", "resume-screening", "ats"]
+    }
+  ]
+}

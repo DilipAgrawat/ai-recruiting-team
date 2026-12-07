@@ -1,0 +1,3 @@
+invoice_no,client_id,client_name,period_start,period_end,contractor_ids,hours,amount,currency,invoice_date,invoice_due,invoice_status,paid_date,notes
+INV-0003,CL-0003,Corvid Logistics,2026-10-01,2026-10-31,K-0001;K-0002,352,30096,USD,2026-11-10,2026-12-10,paid,2026-12-03,"Tomás 176 h × $97 = $17,072; Hannah 176 h × $74 = $13,024. Earlier months were billed from Dana's old spreadsheet before the team was set up."
+INV-0004,CL-0003,Corvid Logistics,2026-11-01,2026-11-30,K-0001;K-0002,320,27360,USD,2026-12-01,2026-12-31,sent,,"Tomás 160 h × $97 = $15,520; Hannah 160 h × $74 = $11,840 (Thanksgiving week 32 h each). Sent to ap@corvidlogistics.example.com."

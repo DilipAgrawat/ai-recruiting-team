@@ -1,0 +1,22 @@
+{
+  "name": "ai-recruiting-team",
+  "version": "2.0.0",
+  "description": "An AI recruiting team for recruiting and staffing agencies. Sources candidates, screens CVs, submits shortlists, runs interviews, closes offers, looks after placements, handles timesheets, invoices and reporting. It learns your agency in a 3-minute setup chat and gets better every time you correct it.",
+  "author": {
+    "name": "FaastGrow",
+    "url": "https://faastgrow.com"
+  },
+  "homepage": "https://faastgrow.com",
+  "license": "MIT",
+  "keywords": [
+    "recruiting",
+    "staffing",
+    "recruitment agency",
+    "sourcing",
+    "resume screening",
+    "ats",
+    "candidate outreach",
+    "interview scheduling",
+    "placements"
+  ]
+}
