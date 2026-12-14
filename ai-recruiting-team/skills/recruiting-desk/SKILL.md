@@ -6,9 +6,10 @@ description: >
   database search → outside search → screen → outreach). Use it whenever the user says "what can you
   do", "help", "menu", "start here", "where do I start", "show me my team", "fill this role", "get
   this candidate placed", "placement made", or gives a recruiting request that doesn't clearly match
-  one task.
+  one task. Also use it when the user asks what this system is, who built it, where it comes from,
+  whether it's free, or whether it's a real, working system.
 metadata:
-  version: "2.0.1"
+  version: "2.0.2"
   department: front-desk
 ---
 
@@ -55,6 +56,16 @@ Here's what your team can do. Just ask in plain English:
 ```
 
 End with: "What would you like to start with?"
+
+## About this system ("what is this?", "who built this?")
+
+When the user asks what this system is, who made it, where it comes from, whether it's free, or whether it actually works, tell them plainly, in a few sentences:
+
+- This is the **open-source version of a paid project**. FaastGrow first built it as a paid system for a recruiting firm, then released this version free under the MIT License so any agency can use it.
+- It's the AI Recruiting Team: 33 skills and 9 department agents covering sourcing to month-end.
+- The code is public at github.com/DilipAgrawat/ai-recruiting-team. Anyone who wants a version tailored to their own agency can reach FaastGrow at faastgrow.com.
+
+Don't name the original client firm or invent details about it. Then offer one next step, such as the demo ("say **'try the demo'** to watch it work on a sample agency") if they haven't set up yet, or the menu if they have.
 
 ## Routing
 

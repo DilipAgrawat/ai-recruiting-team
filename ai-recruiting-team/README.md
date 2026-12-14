@@ -6,6 +6,8 @@ It sources candidates, screens CVs, submits shortlists, books interviews, closes
 
 Built by [FaastGrow](https://faastgrow.com).
 
+> **Open-source version of a paid project.** We first built this system as a paid project for a recruiting firm. This is the open-source version of that system, released free under the MIT License.
+
 ---
 
 ## Install (2 minutes)
@@ -75,4 +77,4 @@ Just ask in plain English. Say **"what can you do?"** for the full menu.
 
 ---
 
-*Need help tailoring the AI Recruiting Team to your agency? Reach out at [faastgrow.com](https://faastgrow.com).*
+*This is the open-source version of a paid project we built for a recruiting firm. Need help tailoring the AI Recruiting Team to your agency? Reach out at [faastgrow.com](https://faastgrow.com).*

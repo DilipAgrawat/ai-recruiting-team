@@ -6,6 +6,8 @@ It finds candidates, screens CVs, sends shortlists, books interviews, helps clos
 
 33 skills and 9 specialist agents, covering everything from sourcing to month-end. Free to use, MIT licensed.
 
+> **Open-source version of a paid project.** We first built this system as a paid project for a recruiting firm. This repo is the open-source version of that system, released free so any agency can use it. Want a version built around your own agency? See [faastgrow.com](https://faastgrow.com).
+
 ---
 
 ## Install
@@ -149,6 +151,7 @@ Skills by department: Front Desk (5), Sourcing (5), Screening (4), Submissions (
 
 ## Questions
 
+- **Where does it come from?** It's the open-source version of a paid project we built for a recruiting firm. The same system, released free under the MIT License.
 - **Is it really free?** Yes. You pay only for your own Claude plan and any paid tools you choose to connect (like Apify).
 - **Does it work for contract and temp desks?** Yes: shifts, timesheets, compliance expiries and contract invoicing are built in. Perm-only agencies never see those parts.
 - **Which countries?** It's built for the US, UK, EU, India and other markets, and it follows local privacy rules (GDPR, UK GDPR, DPDP) when contacting candidates.
@@ -156,6 +159,6 @@ Skills by department: Front Desk (5), Sourcing (5), Screening (4), Submissions (
 
 ---
 
-Built by [FaastGrow](https://faastgrow.com). Want it tailored to your agency? Get in touch at [faastgrow.com](https://faastgrow.com).
+Built by [FaastGrow](https://faastgrow.com). This is the open-source version of a paid project we built for a recruiting firm. Want it tailored to your agency? Get in touch at [faastgrow.com](https://faastgrow.com).
 
 MIT License.

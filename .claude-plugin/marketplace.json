@@ -9,7 +9,7 @@
     {
       "name": "ai-recruiting-team",
       "source": "./ai-recruiting-team",
-      "description": "An AI recruiting team for recruiting and staffing agencies: sourcing, screening, submissions, interviews, offers, placement care, timesheets, invoices and reporting.",
+      "description": "Open-source version of a paid project built for a recruiting firm. An AI recruiting team for recruiting and staffing agencies: sourcing, screening, submissions, interviews, offers, placement care, timesheets, invoices and reporting.",
       "category": "productivity",
       "tags": ["recruiting", "staffing", "recruitment-agency", "sourcing", "resume-screening", "ats"]
     }
